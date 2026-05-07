@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Check variant",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "selectedChecks": [
+    {
+      "checkName": "SLIN_VERS",
+      "parameters": [
+        {
+          "name": "ABAPLanguageVersion",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "checkName": "SYCM_CHECK_ABAP_LANGU_VERSION"
+    },
+    {
+      "checkName": "SYCM_CLOUD_ALLOWED_OBJCT_TYPES"
+    },
+    {
+      "checkName": "DD_CI_DDIC_CONSISTENCY_AC"
+    },
+    {
+      "checkName": "ODATA_CONSIST_EVTB"
+    },
+    {
+      "checkName": "ODATA_CONSISTENCY"
+    },
+    {
+      "checkName": "CI_SQL1_CONSISTENCY"
+    },
+    {
+      "checkName": "BDEF_IMPL_CHECK"
+    },
+    {
+      "checkName": "SYCM_S4H_CDS_PRIV_ACC",
+      "parameters": [
+        {
+          "name": "ReleaseID"
+        },
+        {
+          "name": "SAPNotes"
+        }
+      ]
+    },
+    {
+      "checkName": "SYCM_S4H_FIELD_EXT",
+      "parameters": [
+        {
+          "name": "ReleaseID"
+        },
+        {
+          "name": "SAPNotes"
+        },
+        {
+          "name": "MaterialNumberLength",
+          "value": "0"
+        },
+        {
+          "name": "AmountFLE",
+          "value": "false"
+        },
+        {
+          "name": "SegmentFLE",
+          "value": "false"
+        },
+        {
+          "name": "SeasonFLE",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "checkName": "SYCM_S4H_SAP_QUERY",
+      "parameters": [
+        {
+          "name": "ReleaseID"
+        }
+      ]
+    }
+  ]
+}
